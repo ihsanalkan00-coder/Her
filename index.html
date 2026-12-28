@@ -77,7 +77,7 @@ function rnd() {
 
 /* ---------- the portrait comes from the photo (face.png), in face units: 100 wide ---------- */
 const PHOTO = await new Promise((ok, fail) => {
-  const im = new Image(); im.onload = () => ok(im); im.onerror = fail; im.src = 'face.jpg';
+  const im = new Image(); im.onload = () => ok(im); im.onerror = fail; im.src = 'face.png';
 });
 const PX = PHOTO.width / 100;                                   // photo pixels per face unit
 const FACE_W = 100, FACE_H = PHOTO.height / PX;
